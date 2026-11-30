@@ -50,3 +50,10 @@ Screenshots of the Nintendo 3DS application will be added here.
 Friendmii is an independent community project and is not affiliated with, endorsed by, or sponsored by Nintendo.
 
 Nintendo and Nintendo 3DS are trademarks of Nintendo.
+
+## Credits
+
+Developed by Saru
+
+Website: https://friendmii.cc
+
