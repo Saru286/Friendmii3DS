@@ -53,6 +53,6 @@ Nintendo and Nintendo 3DS are trademarks of Nintendo.
 
 ## Credits
 
-Developed by the Friendmii project.
+Developed by Saru
 
 Website: https://friendmii.cc
